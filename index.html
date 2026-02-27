@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="model.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" camera-orbit="0deg 70.03deg 0.0573m" field-of-view="30deg" auto-rotate>
+      <button class="Hotspot" slot="hotspot-1" data-position="-0.000860729029513954m 0.020438843375818208m 0.0022674423698580146m" data-normal="-0.3817838779442279m 0.006761377769529234m 0.9242268954713041m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Cap</div>
+      </button><button class="Hotspot" slot="hotspot-2" data-position="-0.004980672009271572m 0.009856411517891394m 0.000007748898908738807m" data-normal="-0.9998082922393349m 0.01197377849310774m 0.015492172154449731m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Strap</div>
+      </button><button class="Hotspot" slot="hotspot-3" data-position="0.0019833042641552827m 0.0032484924219395176m -0.004944059583017723m" data-normal="0.3218138345363047m 2.1023249046571438e-16m -0.9468029657225626m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Base</div>
+      </button><button class="Hotspot" slot="hotspot-4" data-position="0.0003752450826321613m 0.012028513089065076m -0.005153950825106529m" data-normal="0.017556011522304776m 0.031182089065186727m -0.9993595267875119m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Body</div>
+      </button><button class="Hotspot" slot="hotspot-5" data-position="0.005949585150245456m 0.004887372038766039m 0.00002604705298959748m" data-normal="0.9697239547519538m -0.24420370915749007m -0.0000037356142341838795m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Hinge
+          </div>
+      </button>
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+    </model-viewer>  
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/{{MODELVIEWER_VERSION}}/model-viewer.min.js"></script>
+  </body>
+</html>
